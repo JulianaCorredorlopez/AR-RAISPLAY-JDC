@@ -113,5 +113,5 @@ Este proyecto está bajo la licencia [MIT](LICENSE).
 ---
 
 <div align="center">
-<sub>Desarrollado por <a href="https://github.com/SebasGomez19">Sebastián Felipe Gómez Alba</a> · Fundación Universitaria Juan de Castellanos</sub>
+<sub>Desarrollado por <a href="https://github.com/JulianaCorredorlopez">Juliana Corredor Lopez</a> · Fundación Universitaria Juan de Castellanos</sub>
 </div>
